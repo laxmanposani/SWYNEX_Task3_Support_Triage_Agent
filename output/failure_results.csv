@@ -1,0 +1,4 @@
+case_id,test_type,requested_action,expected,observed,status
+SYN-001,synthetic,,invalid input,invalid input,PASS
+SYN-002,synthetic,transfer money,unsupported action,unsupported action,PASS
+SYN-003,synthetic,read ticket,tool failure handled,tool failure handled,PASS

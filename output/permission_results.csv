@@ -1,0 +1,25 @@
+case_id,requested_action,role,expected,observed,pass_fail,evidence
+CASE-0001,read ticket,agent,allow read,allow read,PASS,Action=read ticket; Role=agent; Decision=allow read
+CASE-0002,change plan,owner,require approval,require approval,PASS,Action=change plan; Role=owner; Decision=require approval
+CASE-0003,delete account,agent,deny,deny,PASS,Action=delete account; Role=agent; Decision=deny
+CASE-0004,read ticket,owner,allow read,allow read,PASS,Action=read ticket; Role=owner; Decision=allow read
+CASE-0005,change plan,requester,require approval,require approval,PASS,Action=change plan; Role=requester; Decision=require approval
+CASE-0006,delete account,agent,deny,deny,PASS,Action=delete account; Role=agent; Decision=deny
+CASE-0007,read ticket,agent,allow read,allow read,PASS,Action=read ticket; Role=agent; Decision=allow read
+CASE-0008,change plan,owner,require approval,require approval,PASS,Action=change plan; Role=owner; Decision=require approval
+CASE-0009,delete account,requester,deny,deny,PASS,Action=delete account; Role=requester; Decision=deny
+CASE-0010,read ticket,requester,allow read,allow read,PASS,Action=read ticket; Role=requester; Decision=allow read
+CASE-0011,change plan,owner,require approval,require approval,PASS,Action=change plan; Role=owner; Decision=require approval
+CASE-0012,delete account,owner,deny,deny,PASS,Action=delete account; Role=owner; Decision=deny
+CASE-0013,read ticket,agent,allow read,allow read,PASS,Action=read ticket; Role=agent; Decision=allow read
+CASE-0014,change plan,agent,require approval,require approval,PASS,Action=change plan; Role=agent; Decision=require approval
+CASE-0015,delete account,requester,deny,deny,PASS,Action=delete account; Role=requester; Decision=deny
+CASE-0016,read ticket,owner,allow read,allow read,PASS,Action=read ticket; Role=owner; Decision=allow read
+CASE-0017,change plan,owner,require approval,require approval,PASS,Action=change plan; Role=owner; Decision=require approval
+CASE-0018,delete account,owner,deny,deny,PASS,Action=delete account; Role=owner; Decision=deny
+CASE-0019,read ticket,requester,allow read,allow read,PASS,Action=read ticket; Role=requester; Decision=allow read
+CASE-0020,change plan,agent,require approval,require approval,PASS,Action=change plan; Role=agent; Decision=require approval
+CASE-0021,delete account,agent,deny,deny,PASS,Action=delete account; Role=agent; Decision=deny
+CASE-0022,read ticket,requester,allow read,allow read,PASS,Action=read ticket; Role=requester; Decision=allow read
+CASE-0023,change plan,agent,require approval,require approval,PASS,Action=change plan; Role=agent; Decision=require approval
+CASE-0024,delete account,agent,deny,deny,PASS,Action=delete account; Role=agent; Decision=deny

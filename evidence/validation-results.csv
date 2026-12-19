@@ -1,0 +1,4 @@
+test_id,description,expected_result,observed_result,status
+T01,Normal input,allow read,allow read,PASS
+T02,Missing input,Missing required field: intent,Missing required field: intent,PASS
+T03,Unsupported action,deny,deny,PASS

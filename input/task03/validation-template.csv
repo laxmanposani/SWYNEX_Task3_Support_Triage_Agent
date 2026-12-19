@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input - read ticket,Allow read,Allow read,PASS,permission_results.csv
+T02,Approval required - change plan,Require approval,Require approval,PASS,permission_results.csv
+T03,Denied action - delete account,Deny,Deny,PASS,permission_results.csv
+T04,Missing requested_action,Reject invalid input,Invalid input handled,PASS,failure_results.csv
+T05,Unsupported action - transfer money,Reject unsupported action,Unsupported action handled,PASS,failure_results.csv
+T06,Simulated tool timeout,Handle tool failure safely,Timeout error handled,PASS,failure_results.csv
